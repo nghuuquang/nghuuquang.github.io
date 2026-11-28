@@ -1,75 +1,292 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <script>
-MathJax = {
-    tex: {
-        inlineMath: {'[+]': [['$', '$']]}
-    }
-};
-</script>
 
-<script defer
-src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
-</script>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lịch sử các hệ phương trình bậc hai</title>
+
+    <style>
+        body {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 30px;
+            font-family: "Times New Roman", serif;
+            font-size: 18px;
+            line-height: 1.8;
+            color: #333;
+            background-color: #ffffff;
+        }
+
+        h1 {
+            font-size: 28px;
+            line-height: 1.4;
+            color: #003366;
+            margin-top: 25px;
+            margin-bottom: 30px;
+        }
+
+        ul {
+            list-style-type: disc;
+            padding-left: 30px;
+            margin-top: 20px;
+        }
+
+        li {
+            display: list-item;
+            margin-bottom: 25px;
+            padding-left: 5px;
+            text-align: justify;
+        }
+
+        a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #cccccc;
+            margin: 30px 0;
+        }
+
+        mjx-container[display="true"] {
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                margin: 20px auto;
+                padding: 0 18px;
+                font-size: 17px;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+
+            ul {
+                padding-left: 22px;
+            }
+
+            li {
+                text-align: left;
+            }
+        }
+    </style>
+
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: {'[+]': [['$', '$']]}
+            }
+        };
+    </script>
+
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+    </script>
 </head>
 
 <body>
 
 <a href="../../index.html#research">← Back to Homepage</a>
 
-<h1>Lịch sử 90 năm về các bài toán về sự có nghiệm của hệ 2 phương trình (bphtr) bậc hai</h1>
+<h1>Lịch sử 90 năm về các bài toán về sự có nghiệm của hệ hai phương trình (bất phương trình) bậc hai</h1>
 
-<li> Năm 1936 Finsler chứng minh được rằng hệ $\begin{cases} x^TAx\leq 0 \\x^TBx = 0 \end{cases}$ vô nghiệm khi và chỉ khi 
-  tồn tại $\lambda\in\mathbb{R}$ sao cho $A+\lambda B\succ 0$. </li>
+<ul>
 
-<li> Năm 1937 Finsler chứng minh được rằng hệ $\begin{cases} x^TAx< 0 \\x^TBx = 0 \end{cases}$ vô nghiệm khi và chỉ khi 
-  tồn tại $\lambda\in\mathbb{R}$ sao cho $A+\lambda B\succeq 0$. </li>
+<li>
+    Năm 1936 <strong>Finsler</strong> chứng minh được rằng hệ
+    $\begin{cases}
+    x^TAx\leq 0 \\
+    x^TBx = 0
+    \end{cases}$
+    vô nghiệm khi và chỉ khi tồn tại
+    $\lambda\in\mathbb{R}$ sao cho
+    $A+\lambda B\succ 0$.
+</li>
 
-<li> Năm 1964 Calabi chứng minh được rằng hệ $\begin{cases} x^TAx =0 \\x^TBx = 0 \end{cases}$ chỉ có nghiệm không khi và chỉ khi 
-  tồn tại $\lambda, \beta\in\mathbb{R}$ sao cho $\lambda A+\beta B\succ 0$. </li>
+<li>
+    Năm 1937 <strong>Finsler</strong> chứng minh được rằng hệ
+    $\begin{cases}
+    x^TAx&lt;0 \\
+    x^TBx = 0
+    \end{cases}$
+    vô nghiệm khi và chỉ khi tồn tại
+    $\lambda\in\mathbb{R}$ sao cho
+    $A+\lambda B\succeq 0$.
+</li>
 
-<li> Năm 1973 Yakubovich chứng minh được rằng nếu phương trình $x^TBX<0$ có nghiệm thì hệ $\begin{cases} x^TAx <0 \\x^TBx \leq 0 \end{cases}$ vô nghiệm  khi và chỉ khi 
-  tồn tại $\lambda\in\mathbb{R}^+$ sao cho $ A+\lambda B\succeq 0$.   </li>
+<li>
+    Năm 1964 <strong>Calabi</strong> chứng minh được rằng hệ
+    $\begin{cases}
+    x^TAx = 0 \\
+    x^TBx = 0
+    \end{cases}$
+    chỉ có nghiệm không khi và chỉ khi tồn tại
+    $\lambda,\beta\in\mathbb{R}$ sao cho
+    $\lambda A+\beta B\succ 0$.
+</li>
 
-<li> Năm 1990 Yuan chứng minh được rằng nếu phương trình   hệ $\begin{cases} x^TAx <0 \\x^TBx \leq 0 \end{cases}$ vô nghiệm  khi và chỉ khi 
-  tồn tại $\lambda\in [0, 1]$ sao cho $(1-\lambda) A+\lambda B\succeq 0$.  </li>
+<li>
+    Năm 1973 <strong>Yakubovich</strong> chứng minh được rằng
+    nếu bất phương trình $x^TBx&lt;0$ có nghiệm thì hệ
+    $\begin{cases}
+    x^TAx&lt;0 \\
+    x^TBx\leq 0
+    \end{cases}$
+    vô nghiệm khi và chỉ khi tồn tại
+    $\lambda\in\mathbb{R}^+$ sao cho
+    $A+\lambda B\succeq 0$.
+</li>
 
-<li> Năm 1977 Yakubovich chứng minh được rằng nếu phương trình $x^TBX+2b^Tx+b_0<0$ có nghiệm thì hệ $\begin{cases} x^TAX+2a^Tx+a_0 <0 \\x^TBX+2b^Tx+b_0 \leq 0 \end{cases}$ vô nghiệm  khi và chỉ khi 
-  tồn tại $\lambda\in\mathbb{R}^+$ sao cho $ \begin{bmatrix}A+\lambda B & a+\lambda b \\a^T+\lambda b^T & a_0+\lambda b_0\end{bmatrix} \succeq 0$.   </li>
+<li>
+    Năm 1977 <strong>Yakubovich</strong> chứng minh được rằng
+    nếu bất phương trình
+    $x^TBx+2b^Tx+b_0&lt;0$ có nghiệm thì hệ
+    $\begin{cases}
+    x^TAx+2a^Tx+a_0&lt;0 \\
+    x^TBx+2b^Tx+b_0\leq 0
+    \end{cases}$
+    vô nghiệm khi và chỉ khi tồn tại
+    $\lambda\in\mathbb{R}^+$ sao cho
 
-<li> Năm 2009 Jeyakumar, Lee and Li  chứng minh được rằng hệ $\begin{cases} x^TAX+2a^Tx+a_0 <0 \\x^TBX+2b^Tx+b_0 < 0 \end{cases}$ vô nghiệm  khi và chỉ khi tồn tại $\lambda, \beta\in\mathbb{R}^+$ sao cho 
-    $\lambda^2+\beta^2>0$ và $ \begin{bmatrix}\lambda A+ \beta B & \lambda a+\beta b \\\lambda a^T+\beta b^T & \lambda a_0+\beta b_0\end{bmatrix}\succeq 0$.  </li>
+    \[
+    \begin{bmatrix}
+    A+\lambda B & a+\lambda b \\
+    a^T+\lambda b^T & a_0+\lambda b_0
+    \end{bmatrix}
+    \succeq 0.
+    \]
+</li>
 
-<li> Năm 2016  Xia, Wang và Sheu chứng minh được rằng cho hai hàm $f(x)=x^TAX+2a^Tx+a_0$ và $g(x)=x^TBX+2b^Tx+b_0$ thoả mãn điều kiện  $x^TBX+2b^Tx+b_0 <0$ và $x^TBX+2b^Tx+b_0 > 0$ đều có nghiệm;
+<li>
+    Năm 1990 <strong>Yuan</strong> chứng minh được rằng hệ
+    $\begin{cases}
+    x^TAx&lt;0 \\
+    x^TBx\leq 0
+    \end{cases}$
+    vô nghiệm khi và chỉ khi tồn tại
+    $\lambda\in[0,1]$ sao cho
+    $(1-\lambda)A+\lambda B\succeq 0$.
+</li>
 
+<li>
+    Năm 2009 <strong>Jeyakumar, Lee and Li</strong>
+    chứng minh được rằng hệ
+    $\begin{cases}
+    x^TAx+2a^Tx+a_0&lt;0 \\
+    x^TBx+2b^Tx+b_0&lt;0
+    \end{cases}$
+    vô nghiệm khi và chỉ khi tồn tại
+    $\lambda,\beta\in\mathbb{R}^+$ sao cho
+    $\lambda^2+\beta^2>0$ và
 
-Khi đó hệ $\begin{cases} x^TAX+2a^Tx+a_0 <0 \\x^TBX+2b^Tx+b_0 = 0 \end{cases}$ vô nghiệm  khi và chỉ khi tồn tại $\lambda\in\mathbb{R}$ sao cho  $ \begin{bmatrix}A+\lambda B & a+\lambda b \\a^T+\lambda b^T & a_0+\lambda b_0\end{bmatrix} \succeq 0$.
+    \[
+    \begin{bmatrix}
+    \lambda A+\beta B & \lambda a+\beta b \\
+    \lambda a^T+\beta b^T & \lambda a_0+\beta b_0
+    \end{bmatrix}
+    \succeq 0.
+    \]
+</li>
 
-\[
-\begin{bmatrix}
-V^TAV & V^T(Ax_0+a) \\
-(x_0^TA+a^T)V & f(x_0)
-\end{bmatrix}
-\succeq 0,
-\]
-where $x_0=-\frac{b_0}{2b^Tb}b$ and 
-$V\in\mathbb{R}^{n\times(n-1)}$ is the matrix basis of 
-$\mathcal{N}(b^T)$.    </li>
+<li>
+    Năm 2016 <strong>Xia, Wang và Sheu</strong>
+    chứng minh được rằng cho hai hàm
 
-<li>  Năm 2019 Quang, Sheu chứng minh được rằng cho hai hàm $f(x)=x^TAX+2a^Tx+a_0$ và $g(x)=x^TBX+2b^Tx+b_0$ thoả mãn hai điều kiện sau:<br>
+    \[
+    f(x)=x^TAx+2a^Tx+a_0
+    \]
 
- $x^TBX+2b^Tx+b_0 <0$ và $x^TBX+2b^Tx+b_0 > 0$ đều có nghiệm;<br>
+    và
 
-$\{f=0\}$ không bị tách bởi $g$ tại 0.<br>
+    \[
+    g(x)=x^TBx+2b^Tx+b_0
+    \]
 
-Khi đó hệ $\begin{cases} x^TAX+2a^Tx+a_0 <0 \\x^TBX+2b^Tx+b_0 = 0 \end{cases}$ vô nghiệm  khi và chỉ khi tồn tại $\lambda\in\mathbb{R}$ sao cho  $ \begin{bmatrix}A+\lambda B & a+\lambda b \\a^T+\lambda b^T & a_0+\lambda b_0\end{bmatrix} \succeq 0$.  </li>
+    thoả mãn điều kiện
+    $x^TBx+2b^Tx+b_0&lt;0$ và
+    $x^TBx+2b^Tx+b_0>0$ đều có nghiệm.
 
-<li>   </li>
+    <p>
+    Khi đó hệ
+    $\begin{cases}
+    x^TAx+2a^Tx+a_0&lt;0 \\
+    x^TBx+2b^Tx+b_0=0
+    \end{cases}$
+    vô nghiệm khi và chỉ khi tồn tại
+    $\lambda\in\mathbb{R}$ sao cho
+    </p>
+
+    \[
+    \begin{bmatrix}
+    A+\lambda B & a+\lambda b \\
+    a^T+\lambda b^T & a_0+\lambda b_0
+    \end{bmatrix}
+    \succeq 0.
+    \]
+
+    \[
+    \begin{bmatrix}
+    V^TAV & V^T(Ax_0+a) \\
+    (x_0^TA+a^T)V & f(x_0)
+    \end{bmatrix}
+    \succeq 0,
+    \]
+
+    where $x_0=-\frac{b_0}{2b^Tb}b$ and
+    $V\in\mathbb{R}^{n\times(n-1)}$ is the matrix basis of
+    $\mathcal{N}(b^T)$.
+</li>
+
+<li>
+    Năm 2019 <strong>Quang, Sheu</strong>
+    chứng minh được rằng cho hai hàm
+    $f(x)=x^TAx+2a^Tx+a_0$ và
+    $g(x)=x^TBx+2b^Tx+b_0$
+    thoả mãn hai điều kiện sau:
+
+    <ul>
+        <li>
+            $x^TBx+2b^Tx+b_0&lt;0$ và
+            $x^TBx+2b^Tx+b_0>0$ đều có nghiệm;
+        </li>
+
+        <li>
+            $\{f=0\}$ không bị tách bởi $g$ tại 0.
+        </li>
+    </ul>
+
+    Khi đó hệ
+    $\begin{cases}
+    x^TAx+2a^Tx+a_0&lt;0 \\
+    x^TBx+2b^Tx+b_0=0
+    \end{cases}$
+    vô nghiệm khi và chỉ khi tồn tại
+    $\lambda\in\mathbb{R}$ sao cho
+
+    \[
+    \begin{bmatrix}
+    A+\lambda B & a+\lambda b \\
+    a^T+\lambda b^T & a_0+\lambda b_0
+    \end{bmatrix}
+    \succeq 0.
+    \]
+</li>
+
+</ul>
 
 <hr>
 
-<a href="../../index.html#research">Back to Homepage</a>
+<a href="../../index.html#research">← Back to Homepage</a>
 
 </body>
 </html>
