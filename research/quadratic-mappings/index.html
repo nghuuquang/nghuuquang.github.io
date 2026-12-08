@@ -41,7 +41,7 @@ x, y, z = sp.symbols('x, y, z'), a = randint(-2,5), b = choice([sp.sin(x), 2*x, 
 a + b, a - b, a * b, a / b, a ** b, a // b, a % b, >=, <=, ==, != <br>
 a.cross(b), f.evalf(subs={x: 1, y: 2, z: 3})<br>
 A = sp.Matrix([[1, 2], [4, 5]]), A.det(), A.inv(), A.rank(), A.eigenvals(), A.eigenvects() <br>
-eq1 = Eq(x, 1), eq2 = Eq(2*x + 4*y, 0), eq3 = Eq(2*z, 3), sol = solve([eq1, eq2, eq3], [x, y, z]) <br>
+eq1 = Eq(x, 1), eq2 = Eq(4*y, 0), eq3 = Eq(2*z, 3), sol = solve([eq1, eq2, eq3], [x, y, z]) <br>
 sp.limit(f, x, 0), sp.limit(f, x, sp.oo, dir='+'), sp.diff(f, x), sp.integrate(f, x) <br>
 sp.integrate(f, (x, 0, 2)), f.diff(x).simplify() <br>
 tudien = {x: sp.Rational(1, 3), y: -5, a: -4/3} print(tudien[x])
