@@ -52,6 +52,15 @@ end{tikzpicture}
         <p>Vietnam</p>
     </div>
 </div>
+<h3>Vẽ điểm</h3>
+\tkzDefPoints{0/1/A,5/0/B,0/3/C, 3/4/D} \tkzDrawPoints[size=2,fill=black](A,B,C,D) \tkzLabelPoints[below left](A,C) \tkzLabelPoints[above right](B,D) <br>
+<h3>Vẽ đoạn, đường qua 2 điểm</h3>
+\tkzDrawSegments[line width=0.5pt, dashed, red](B,D D,A) \tkzDrawSegments[](A,B) \tkzDrawLines[add = 1 and 2, color=red, line width=0.5pt, dashed](A,B)  <br> \tkzDrawLines[color=red, line width=0.5pt, dashed](A,B)
+
+<h3>Lấy điểm thuộc đường thẳng</h3>
+\coordinate (I) at ($(A)!1/2!(B)$); \tkzDrawPoints(I)  \tkzLabelPoints[below](I)
+<h3>  Lấy điểm thuộc elip hoặc đtr  </h3>
+\coordinate (M) at ($(I)+(60:3cm and 3cm)$);   \tkzDrawPoints[size=2,fill=black](M)   \tkzLabelPoints[above right](M)
 
     
 <h2>GeoGebra</h2>
